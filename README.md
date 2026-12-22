@@ -1,5 +1,7 @@
 # Prisma Jam
 
+[![Build Android](https://github.com/EldoFarias/prisma-jam/actions/workflows/android.yml/badge.svg)](https://github.com/EldoFarias/prisma-jam/actions/workflows/android.yml) [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-1b2446)](LICENSE) ![Android 7.0 ou superior](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white) ![Kotlin e Jetpack Compose](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white)
+
 Puzzle casual para Android: deslize os blocos de gelatina até a porta da mesma cor antes do tempo acabar.
 Kotlin + Jetpack Compose, monetizado com AdMob, publicado só na Play Store.
 
